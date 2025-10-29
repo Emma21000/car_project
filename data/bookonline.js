@@ -8,6 +8,9 @@ export const bookonline = {
             name: "Style My Ride",
         },
         {
+            name: "READ MORE"
+        },
+        {
             name: "ONE HOUR"
         },
         {

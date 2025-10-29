@@ -9,12 +9,12 @@ export default function Navbar({ data }) {
   }
 
   return (
-    <div className='w-full'>
-      <div className='relative flex items-center lg:justify-around justify-between py-5 font-head font-thin bg-menubg text-white'>
+    <div className='w-full fixed top-0 left-0'>
+      <div className='flex items-center lg:justify-around justify-between py-6 font-head font-thin bg-menubg text-white'>
           <h1 className='text-5xl px-8 lg:px-0'>{data.logo}</h1>
           <div className='hidden lg:flex items-center justify-center gap-8'>
               {data.menu.map((elem,index)=>(
-                  <Link className='cursor-pointer text-base bg-[#63768D] py-2 px-6 tracking-wide hover:bg-[#FDFFFC] hover:text-menubg' key={index} href={elem.path} >{elem.title}</Link>
+                  <Link className='cursor-pointer text-xl bg-[#63768D] py-2 px-6 tracking-widest hover:bg-[#FDFFFC] hover:text-menubg' key={index} href={elem.path} >{elem.title}</Link>
               ))}
           </div>
           <div className='hidden lg:flex items-center justify-end gap-4'>
